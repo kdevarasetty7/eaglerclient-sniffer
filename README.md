@@ -1,4 +1,4 @@
-# EaglerClient Sniffer
+# EaglerClient Sniffer (For personal servers [Anticheat req.])
 
 A Spigot plugin that shows which client each player is using
 (Vanilla, Forge, Lunar, Eaglercraft, etc.) by reading the client brand.
