@@ -1,0 +1,14 @@
+name: EaglerClientSniffer
+main: io.github.kdevarasetty7.eaglerclientsniffer.ClientSniffer
+version: 1.0
+author: kdevarasetty7
+description: Shows which client each player is using
+commands:
+  client:
+    description: Show which client a player is using
+    usage: /client <player|list|eagler>
+    permission: sniffer.use
+permissions:
+  sniffer.use:
+    description: See client info and join alerts
+    default: op
