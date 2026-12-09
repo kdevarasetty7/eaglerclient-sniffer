@@ -36,3 +36,6 @@ Don't use it as proof for bans.
 
 ## License
 MIT
+
+
+Please note this is for own servers, if you are a staff, this plugin WILL NOT work in major servers like Hypixel, ArchMC and Minemen!
