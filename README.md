@@ -33,9 +33,8 @@ The jar will be in `target/`.
 ## Notes
 The client brand is self-reported, so modified clients can fake it.
 Don't use it as proof for bans.
+Please note this is for own servers, if you are a staff, this plugin WILL NOT work in major servers like Hypixel, ArchMC and Minemen!
 
 ## License
 MIT
 
-
-Please note this is for own servers, if you are a staff, this plugin WILL NOT work in major servers like Hypixel, ArchMC and Minemen!
